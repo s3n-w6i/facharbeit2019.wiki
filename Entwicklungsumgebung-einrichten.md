@@ -11,6 +11,7 @@
 1. `https://github.com/pr0gr8mm3r/facharbeit2019` als Repository-Url eingeben
 1. `Enter`
 1. Speicherort angeben
+1. Evtl. Nutzername und Passwort eingeben (wenn erforderlich)
 1. Warten
 1. Wenn eine Benachrichtigung kommt, ob der Ordner geöffnet werden soll, akzeptieren
 > **Die Projektdateien werden automatisch heruntergeladen, man braucht keine ZIP-Datei!**
@@ -20,4 +21,4 @@ Jedes Feature, das programmiert wird, bekommt einen eigenen Branch zur Organisat
 1. Links unten in der blauen Leiste auf das erste Symbol gehen (:arrow_up:`master`)
 1. Branch aus Dialog auswählen (z.B. `suchfunktion`)
 
-siehe auch "Workflow"
+siehe auch "[Workflow](https://github.com/pr0gr8mm3r/facharbeit2019/wiki/Workflow)"

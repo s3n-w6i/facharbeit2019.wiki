@@ -1,5 +1,5 @@
 # Vor dem Programmieren
-1. Sicherstellen, dass der Branch richtig ist (siehe im Artikel "Entwicklungnsumgebung einrichten" "4. Branch auswählen")
+1. Sicherstellen, dass der Branch richtig ist (siehe im Artikel ["Entwicklungsumgebung einrichten" "4. Branch auswählen"](https://github.com/pr0gr8mm3r/facharbeit2019/wiki/Entwicklungsumgebung-einrichten#4-branch-ausw%C3%A4hlen))
 1. Alle Änderungen synchronisieren (siehe "Änderungen synchronisieren")
 # Nach dem Programmieren
 1. siehe "Code-Änderungen hochladen". Änderungen können natürlich auch immer zwischendrin hochgeladen werden.

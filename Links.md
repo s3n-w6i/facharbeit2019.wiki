@@ -1,3 +1,6 @@
 - [Angular](angular.io)
 - [Angular Material (Benutzeroberfläche)](https://material.angular.io/components/categories)
 - [Typescript (Programmiersprache)](https://www.typescriptlang.org/)
+- [RxJS ](https://rxjs.dev/)(state management):
+  - [Intro](https://rxjs.dev/guide/overview)
+  - [Reference](https://rxjs.dev/api)

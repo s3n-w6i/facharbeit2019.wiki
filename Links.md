@@ -1,0 +1,3 @@
+- [Angular](angular.io)
+- [Angular Material (Benutzeroberfläche)](https://material.angular.io/components/categories)
+- [Typescript (Programmiersprache)](https://www.typescriptlang.org/)

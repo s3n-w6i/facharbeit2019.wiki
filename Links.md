@@ -2,6 +2,6 @@
 - [Angular Material (Benutzeroberfläche)](https://material.angular.io/components/categories)
 - [Typescript (Programmiersprache)](https://www.typescriptlang.org/)
 - [RxJS ](https://rxjs.dev/)(state management):
-  - [Angular Intro] (https://angular.io/guide/observables)
+  - [Angular Intro](https://angular.io/guide/observables)
   - [Intro](https://rxjs.dev/guide/overview)
   - [Reference](https://rxjs.dev/api)
